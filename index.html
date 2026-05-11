@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <title>Student Performance Analyzer</title>
+   <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+   <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+  
+   <py-config>
+       packages = ["matplotlib"]
+   </py-config>
+
+
+   <style>
+       body {
+           font-family: Arial;
+           padding: 20px;
+           background: #f2f2f2;
+       }
+       .box {
+           background: white;
+           padding: 20px;
+           border-radius: 10px;
+           max-width: 500px;
+           margin: auto;
+       }
+       input, select, button {
+           width: 100%;
+           padding: 10px;
+           margin-top: 10px;
+       }
+       #graph {
+           margin-top: 20px;
+       }
+   </style>
+</head>
+
+
+<body>
+<div class="box">
+   <h2>Student Performance Analyzer</h2>
+
+
+   <select id="assignment">
+       <option>Drill 1</option>
+       <option>Drill 2</option>
+       <option>Seatwork 1</option>
+       <option>Seatwork 2</option>
+       <option>Skills Test</option>
+       <option>Quarter Project</option>
+   </select>
+
+
+   <input type="number" id="score" placeholder="Enter Score">
+
+
+   <button py-click="save_score">Save Score</button>
+   <button py-click="show_graph">Show Graph</button>
+
+
+   <p id="output">Ready.</p>
+   <div id="graph"></div>
+</div>
+
+
+<py-script src="main.py"></py-script>
+
+
+</body>
+</html>
